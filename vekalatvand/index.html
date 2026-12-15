@@ -186,6 +186,9 @@ section{position:relative;padding:90px 20px;z-index:2}
 .sec-head h2 span{color:var(--gold)}
 .sec-head p{color:var(--muted);font-size:.98rem}
 .divider{width:110px;height:4px;margin:14px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent);border-radius:99px}
+.img-banner{border-radius:22px;overflow:hidden;border:1px solid var(--gold);box-shadow:0 20px 60px rgba(0,0,0,.5);margin:0 auto 28px;max-width:900px}
+.img-banner img{width:100%;height:300px;object-fit:cover;display:block}
+@media(max-width:600px){.img-banner img{height:200px}}
 
 /* stats */
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -424,6 +427,7 @@ footer b{color:var(--gold2);font-family:'Lalezar';font-size:1.4rem}
 <section id="mehrieh">
   <div class="wrap">
     <div class="sec-head reveal"><span class="sec-tag">ماشین حساب مهریه به نرخ روز</span><h2>مهریه‌ات <span>الان چقدر می‌ارزه؟</span> همین‌جا حساب کن</h2><div class="divider"></div><p>سکه و وجه نقد — بر اساس سال عقد تا ۱۴۰۵. نتیجه <b style="color:var(--gold2)">تقریبی</b> است و عدد دقیق دادگاه را وکیل مشخص می‌کند.</p><p data-coin-date style="text-align:center;font-size:.78rem;color:#b8a88f;margin-top:8px">قیمت سکه به‌صورت خودکار هر ۸ ساعت به‌روز می‌شود</p></div>
+    <div class="img-banner reveal"><img src="assets/sec-mehrieh.jpg" alt="محاسبه مهریه به نرخ روز — سکه طلا، حلقه، سند ازدواج و ترازوی عدالت" loading="lazy" width="1200" height="800"></div>
     <div class="calc-box reveal">
       <div class="sound-row"><button class="sound-toggle on" id="soundToggle" type="button"><i class="fa-solid fa-volume-high"></i> صدای دکمه‌ها روشن</button></div>
       <div class="calc-tabs">
@@ -478,6 +482,7 @@ footer b{color:var(--gold2);font-family:'Lalezar';font-size:1.4rem}
   <div class="sticker-field"><div class="stk dark float-b" data-speed="0.4" style="width:110px;height:110px;bottom:5%;right:3%"><div><i class="fa-solid fa-book-open"></i><br><small>دانش</small></div></div></div>
   <div class="wrap">
     <div class="sec-head reveal"><span class="sec-tag">درباره وکیل و فلسفه وکالت‌وند</span><h2>وکیل مرتضی الماس پور؛ <span>وکیلی که پرونده شما را زندگی می‌کند</span></h2><div class="divider"></div></div>
+    <div class="img-banner reveal"><img src="assets/sec-courtroom.jpg" alt="سالن دادگاه و ترازوی عدالت — فضای رسمی وکالت‌وند" loading="lazy" width="600" height="400"></div>
     <div class="about-grid">
       <div class="about-card reveal">
         <h3><i class="fa fa-user-tie"></i> زندگینامه و تحصیلات</h3>
@@ -518,6 +523,7 @@ footer b{color:var(--gold2);font-family:'Lalezar';font-size:1.4rem}
 <section id="services">
   <div class="wrap">
     <div class="sec-head reveal"><span class="sec-tag">خدمات حقوقی وکالت‌وند</span><h2>در چه پرونده‌هایی <span>کنارتان هستیم؟</span></h2><div class="divider"></div><p>از مشاوره اول تا اجرای حکم؛ پوشش کامل دعاوی در سراسر کشور.</p></div>
+    <div class="img-banner reveal"><img src="assets/sec-court.jpg" alt="خدمات حقوقی وکالت‌وند — چکش و ترازوی عدالت در برابر دادگاه" loading="lazy" width="670" height="270"></div>
     <div class="svc-grid">
       <div class="svc reveal" data-num="۱"><div class="svc-icon"><i class="fa-solid fa-gavel"></i></div><h3>دعاوی کیفری</h3><p>کلاهبرداری، خیانت در امانت، سرقت، مواد مخدر، ضرب و جرح، توهین و تهدید؛ دفاع تخصصی از دادسرا تا دیوان عالی.</p><a href="#contact">درخواست دفاع کیفری →</a></div>
       <div class="svc reveal" data-num="۲"><div class="svc-icon"><i class="fa-solid fa-house-chimney"></i></div><h3>دعاوی ملکی و ثبتی</h3><p>خلع ید، تصرف عدوانی، الزام به تنظیم سند، سرقفلی، اراضی و اختلافات ثبتی با تکیه بر کارشناسی رسمی.</p><a href="#contact">مشاوره ملکی →</a></div>
