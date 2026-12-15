@@ -36,6 +36,7 @@
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&family=Lalezar&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preload" as="image" href="assets/hero-lawyer.jpg" fetchpriority="high">
 <style>
 :root{
   --black:#0a0705;
@@ -153,7 +154,8 @@ linear-gradient(180deg,#0f0a06 0%,#120c07 50%,#0a0705 100%)}
 /* lawyer card */
 .lawyer-card{position:relative;background:linear-gradient(180deg,#221608,#120c07);border:1px solid var(--gold);border-radius:28px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 8px rgba(200,155,90,.06);overflow:hidden;transform-style:preserve-3d}
 .lawyer-card::before{content:'';position:absolute;top:0;right:0;left:0;height:8px;background:linear-gradient(90deg,#5c3a1c,var(--gold),#fff2cf,var(--gold),#5c3a1c)}
-.lawyer-photo{width:150px;height:150px;margin:6px auto 10px;border-radius:50%;display:grid;place-items:center;font-family:'Lalezar';font-size:3.2rem;color:#1c130b;background:radial-gradient(circle at 30% 25%,#fff6dd,#e8c88a 40%,#8a5f28 85%);border:5px solid #0a0705;outline:3px solid var(--gold);box-shadow:0 15px 40px rgba(200,155,90,.5)}
+.lawyer-photo{width:170px;height:170px;margin:6px auto 10px;border-radius:50%;display:grid;place-items:center;font-family:'Lalezar';font-size:3.2rem;color:#1c130b;background:radial-gradient(circle at 30% 25%,#fff6dd,#e8c88a 40%,#8a5f28 85%);border:5px solid #0a0705;outline:3px solid var(--gold);box-shadow:0 15px 40px rgba(200,155,90,.5);overflow:hidden;padding:0}
+.lawyer-photo img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
 .lawyer-card h3{font-size:1.9rem;text-align:center;color:var(--gold2)}
 .lawyer-card .role{text-align:center;color:var(--gold);font-weight:800;font-size:.95rem;background:rgba(200,155,90,.12);border:1px solid var(--line);display:inline-block;padding:4px 18px;border-radius:999px;margin:8px auto;display:table}
 .lawyer-list{margin:18px 0;list-style:none}
@@ -401,7 +403,7 @@ footer b{color:var(--gold2);font-family:'Lalezar';font-size:1.4rem}
 
     <div class="lawyer-card" id="tiltCard">
       <div class="seal">مهر رسمی<br>وکالت‌وند<br>★ ★ ★</div>
-      <div class="lawyer-photo">م ع</div>
+      <div class="lawyer-photo"><img src="assets/hero-lawyer.jpg" alt="مرتضی الماس‌پور وکیل پایه یک دادگستری — دفتر وکالت‌وند" loading="eager" fetchpriority="high" width="340" height="340"></div>
       <h3>مرتضی الماس‌پور</h3>
       <span class="role">وکیل پایه یک دادگستری • عضو کانون وکلای دادگستری</span>
       <ul class="lawyer-list">
